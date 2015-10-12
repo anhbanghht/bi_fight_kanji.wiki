@@ -37,3 +37,20 @@ Fight Kanji　ようこそ！
 
 　　+ パスワードのリセット。
 
+#User table
+|カラム名|物理名|型|NULL|初期値|インデックス|
+|:---|:---:|:---:|:---:|:---:|:---:|
+|ID|id|int|Not null ||PK|
+|名前|name|varchar(256)|Not null |||
+|Eメール|email|varchar(256)|Not null |||
+|パスワード|email|text|Not null |||
+|年齢|age|int|Not null |16||
+
+#User log table
+|カラム名|物理名|型|NULL|初期値|インデックス|
+|:---|:---:|:---:|:---:|:---:|:---:|
+|ID|id|int|Not null ||PK|
+|ユーザーID|u_id|varchar(256)|Not null |||
+|log_data|log data |varchar(256)|Not null |||
+|種類|type|varchar(64)|Not null |||
+|Target_id|target_id|int|Not null |||
