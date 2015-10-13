@@ -1,4 +1,4 @@
-Fight Kanji　ようこそ！
+#Fight Kanji　ようこそ！
 
 == Quick Links ==
 
