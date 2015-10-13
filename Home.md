@@ -2,9 +2,9 @@ Fight Kanji　ようこそ！
 
 == Quick Links ==
 
-+ ソースコード：https://github.com/minh93/bi_fight_kanji
++ ソースコード：[bi fight kanji](https://github.com/anhbanghht/bi_fight_kanji)
 
-+ ウィキ:　https://github.com/minh93/bi_fight_kanji/wiki
++ ウィキ:　[bi fight kanji wiki](https://github.com/minh93/bi_fight_kanji/wiki)
 
 #対象
 対象は、学生は漢字を簡単に覚えます。
